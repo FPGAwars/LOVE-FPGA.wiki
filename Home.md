@@ -22,4 +22,8 @@ Pinchamos en el **botón de Conectar** y seleccionamos el **puerto** donde está
 
 ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Ejemplos/01-circuito-cable/cable-03.png)
 
-Inicialmente, este valor es **desconocido** y se representa mediante una **interrogración (?)**. Se actualizará en cuando haya un cambio. 
+Inicialmente, este valor es **desconocido** y se representa mediante una **interrogración (?)**. Se actualizará en cuando haya un cambio
+
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Ejemplos/01-circuito-cable/cable-04.png)
+
+
