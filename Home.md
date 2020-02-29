@@ -2,7 +2,7 @@
 
 Conexión de componentes virtuales con circuitos reales en la FPGA
 
-## Circuito de una entrada y usa salida
+## Circuito de una entrada y una salida
 
 ### Circuito Cable
 
