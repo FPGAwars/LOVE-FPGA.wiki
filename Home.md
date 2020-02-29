@@ -32,3 +32,7 @@ En azul se muestra el **bit de entrada**. Se envía desde la **interfaz** y lo i
 
 En esta **animación** se muestra en funcionamiento. Primero se hace **reset en la FPGA**. Esto hace que se actualice el **bit de salida** a su valor inicial (0). Al apretar el **botón de cambio**, que inicialmente también es 0, se cambia el bit a 1 y se inyecta en el circuito, por lo que en la salida vemos un 1. Si pulsamos otra vez, inyectamos un 0, y en la salida vemos un 0
 
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Ejemplos/01-circuito-cable/cable-05.gif)
+
+¡Hemos interactuado con nuestro primer circuito real! 🙂
+
