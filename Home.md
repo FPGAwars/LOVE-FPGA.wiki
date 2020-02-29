@@ -17,3 +17,7 @@ Además conectamos a la salida del cable un **LED**, como testigo de lo que sale
 Desde este enlace accedemos al [panel de los componentes virtuales](https://fpgawars.github.io/LOVE-FPGA/Examples/01-Toggle-DisplayBit/index.html)
 
 ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Ejemplos/01-circuito-cable/cable-02.png)
+
+Pinchamos en el **botón de Conectar** y seleccionamos el **puerto** donde está conectada la placa con la FPGA. En el panel tiene dos partes. La **parte superior** es un **botón de cambio** que nos permite cambiar el valor del bit a enviar al circuito del cable. En la parte inferior se muestra  la **salida del circuito**. Este valor se actualiza cada vez que hay un cambio en la salida
+
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Ejemplos/01-circuito-cable/cable-03.png)
