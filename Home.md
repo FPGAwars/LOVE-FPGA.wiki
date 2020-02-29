@@ -36,5 +36,7 @@ En esta **animación** se muestra en funcionamiento. Primero se hace **reset en 
 
 ¡Hemos interactuado con nuestro primer circuito real! 🙂
 
+En este vídeo lo vemos en acción, probado con una placa Alhambra II
+
 [![Click to see the youtube video](http://img.youtube.com/vi/KoiPz8ke7vM/0.jpg)](https://www.youtube.com/watch?v=KoiPz8ke7vM)
 
