@@ -18,6 +18,8 @@ Desde este enlace accedemos al [panel de los componentes virtuales](https://fpga
 
 ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Ejemplos/01-circuito-cable/cable-02.png)
 
-Pinchamos en el **botón de Conectar** y seleccionamos el **puerto** donde está conectada la placa con la FPGA. En el panel tiene dos partes. La **parte superior** es un **botón de cambio** que nos permite cambiar el valor del bit a enviar al circuito del cable. En la parte inferior se muestra  la **salida del circuito**. Este valor se actualiza cada vez que hay un cambio en la salida
+Pinchamos en el **botón de Conectar** y seleccionamos el **puerto** donde está conectada la placa con la FPGA. En el panel tiene dos partes. La **parte superior** es un **botón de cambio** que nos permite cambiar el valor del bit a enviar al circuito del cable. En la parte inferior se muestra  la **salida del circuito**. Este valor se actualiza cada vez que hay un **cambio en la salida**
 
 ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Ejemplos/01-circuito-cable/cable-03.png)
+
+Inicialmente, este valor es **desconocido** y se representa mediante una **interrogración (?)**. Se actualizará en cuando haya un cambio. 
