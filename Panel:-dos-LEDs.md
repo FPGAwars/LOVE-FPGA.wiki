@@ -9,6 +9,8 @@
 * **Descripción**: Panel con dos LEDs virtuales, conectados a las variables bit **a** y **b**
 * **Vídeo demo**:  
 
+[![Click to see the youtube video](http://img.youtube.com/vi/fabMpWK-O04/0.jpg)](https://www.youtube.com/watch?v=fabMpWK-O04)
+
 ### Instrucciones para probar el panel 
 
 TODO
