@@ -6,9 +6,7 @@
 
 * Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/Two-LEDs)
 * **Componente web**: [LED](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Led)
-
 * **Descripción**: Panel con dos LEDs virtuales, conectados a las variables bit **a** y **b**
-
 * **Vídeo demo**:  
 
 ### Instrucciones para probar el panel 
