@@ -21,7 +21,7 @@
 
 ### Circuito de pruebas del panel
 
-Este es el **esquema** del circuito de pruebas del panel
+Este es el **esquema** del **circuito de pruebas** del panel
 
 ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-LEDs/wiki/panel-02.png)
 
