@@ -13,7 +13,11 @@
 
 ### Instrucciones para probar el panel 
 
-TODO
+* **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-LEDs/Panel-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
+* **Conectarse** al panel web disponible en esta URL: [Panel con dos LEDs](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-LEDs/panel.html)
+* Apretar el botón de **Conectar**
+* **Seleccionar** el puerto serie
+* Apretar los pulsadores en la Alhambra II y ver cómo se encienden los LEDs virtuales
 
 ### Circuito de pruebas del panel
 
