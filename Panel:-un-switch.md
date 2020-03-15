@@ -23,8 +23,8 @@
 
 Este es el **esquema** del **circuito de pruebas** del panel
 
-![]()
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-Switch/wiki/panel-02.png)
 
-TODO
+El **estado del switch** se recibe por el **componente virtual varbit-button**, y se saca directamente por el LED7 para verlo
 
 
