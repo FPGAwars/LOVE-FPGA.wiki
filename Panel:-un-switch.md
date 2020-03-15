@@ -17,7 +17,7 @@
 * **Conectarse** al panel web disponible en esta URL: [Panel con dos LEDs](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
-* Accionar el switch con el ratón. Cuando está en posición on (hacia arriba) se encenderá el LED 7 de la placa Alhambra II. Cuando esté en posición OFF (abajo) se apagará
+* **Accionar el switch** con el ratón. Cuando está en posición on (hacia arriba) se encenderá el LED 7 de la placa Alhambra II. Cuando esté en posición OFF (abajo) se apagará
 
 ### Circuito de pruebas del panel
 
