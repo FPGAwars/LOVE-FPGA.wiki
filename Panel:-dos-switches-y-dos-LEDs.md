@@ -1,8 +1,7 @@
-# Panel con dos switches y dos LEDs
 
 ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches-Two-LEDs/wiki/panel-01.png)
 
-### Información
+## Información
 
 * Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/Two-Switches-Two-LEDs)
 * **Componente web**: [LED](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Led)
@@ -14,7 +13,7 @@
 
 [![Click to see the youtube video]()
 
-### Instrucciones para probar el panel 
+## Instrucciones para probar el panel 
 
 * **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches-Two-LEDs/panel-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
 * **Conectarse** al panel web disponible en esta URL: [Panel con dos Switches y dos LEDs](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches-Two-LEDs/panel.html)
@@ -22,7 +21,7 @@
 * **Seleccionar** el puerto serie
 * Apretar los pulsadores en la Alhambra II y ver cómo se encienden los LEDs virtuales
 
-### Circuito de pruebas del panel
+## Circuito de pruebas del panel
 
 Este es el **esquema** del **circuito de pruebas** del panel
 
