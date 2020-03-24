@@ -10,7 +10,7 @@
 * **Descripción**: Panel con dos switches y dos LEDs virtuales, conectados a las variables bit **a** y **b**
 * **Vídeo demo**:  
 
-[![Click to see the youtube video]()
+[![Click to see the youtube video](https://www.youtube.com/watch?v=kIgmALSPI2c)
 
 ### Instrucciones para probar el panel 
 
