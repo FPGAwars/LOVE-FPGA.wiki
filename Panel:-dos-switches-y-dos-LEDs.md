@@ -24,7 +24,7 @@
 
 Este es el **esquema** del **circuito de pruebas** del panel
 
-![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-LEDs/wiki/panel-02.png)
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches-Two-LEDs/wiki/panel-02.png)
 
 Los dos pulsadores de la placa se muestran por los LEDs 0 y 7 respectivamente y se conectan a las entradas del componente **Display-VarBitx2**. Este es el encargado de envir su estado al PC para actuar sobre los **LEDs virtuales**. A cada una de las dos **variables binarias** se le **asigna un nombre**. El **bóton 1** está asociado a la variable **"a"** y el **botón 2** a la variable **"b"**
 
