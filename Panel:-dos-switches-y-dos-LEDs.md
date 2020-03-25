@@ -18,7 +18,7 @@
 * **Conectarse** al panel web disponible en esta URL: [Panel con dos Switches y dos LEDs](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches-Two-LEDs/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
-* Apretar los pulsadores en la Alhambra II y ver cómo se encienden los LEDs virtuales
+* Activar los switches con el ratón
 
 ## Circuito de pruebas del panel
 
