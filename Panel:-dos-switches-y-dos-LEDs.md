@@ -11,7 +11,6 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/kIgmALSPI2c/0.jpg)](https://www.youtube.com/watch?v=kIgmALSPI2c)
 
-[![Click to see the youtube video]()
 
 ## Instrucciones para probar el panel 
 
