@@ -3,10 +3,10 @@
 
 ## Información
 
-* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/Two-Switches-Two-LEDs)
+* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/Four-LEDs-four-Switches)
 * **Componente web**: [LED](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Led)
 * **Componente web**: [Switch](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch)
-* **Descripción**: Panel con dos switches y dos LEDs virtuales, conectados a las variables bit **a** y **b**
+* **Descripción**: Panel con cuatro switches y cuatro LEDs virtuales, conectados a las variables bit **a**, **b**, **c** y **d**
 * **Vídeo demo**:  
 
 [![Click to see the youtube video](http://img.youtube.com/vi/kIgmALSPI2c/0.jpg)](https://www.youtube.com/watch?v=kIgmALSPI2c)
