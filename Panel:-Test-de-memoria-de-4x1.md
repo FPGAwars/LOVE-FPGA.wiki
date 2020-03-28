@@ -4,12 +4,13 @@
 
 * Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Memory-4x1-test/wiki/panel-01.png)
 * **Componente web**: [LED](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Led)
-* **Componente web**: [Switch](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch)
-* **Descripción**: Panel con cuatro switches y cuatro LEDs virtuales, conectados a las variables bit **a**, **b**, **c** y **d**
+* **Componente web**: [Switch](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch)**
+* **Componente web**: [PushButton](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/PushButton)
+* **Descripción**: Panel para probar una **memoria** de **4** posiciones de **1 bit**. Incorpora **dos switches** para establecer la **dirección** de acceso (variables a y b). Uno para el **dato** a grabar (variable c). Un **pulsador** para **grabar** el dato en la dirección de memoria (variable d). Y un **LED** para mostrar la salida de la memoria (variable de salida a) 
+
 * **Vídeo demo**:  
 
 [![Click to see the youtube video](http://img.youtube.com/vi/izot6Ve7JRo/0.jpg)](https://www.youtube.com/watch?v=izot6Ve7JRo)
-
 
 ## Instrucciones para probar el panel 
 
