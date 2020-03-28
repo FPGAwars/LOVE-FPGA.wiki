@@ -8,7 +8,7 @@
 * **Componente web**: [PushButton](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/PushButton)
 * **Descripción**: Panel para probar una **memoria** de **4** posiciones de **1 bit**. Incorpora **dos switches** para establecer la **dirección** de acceso (variables a y b). Uno para el **dato** a grabar (variable c). Un **pulsador** para **grabar** el dato en la dirección de memoria (variable d). Y un **LED** para mostrar la salida de la memoria (variable de salida a) 
 
-* **Vídeo demo**:  
+## Vídeo demo:  
 
 [![Click to see the youtube video](http://img.youtube.com/vi/izot6Ve7JRo/0.jpg)](https://www.youtube.com/watch?v=izot6Ve7JRo)
 
