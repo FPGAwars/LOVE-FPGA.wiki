@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/FPGAwars/LOVE-FPGA/master/Web-panels/Four-LEDs-four-Switches/wiki/panel-01.png)
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Memory-4x1-test/wiki/panel-01.png)
 
 ## Información
 
