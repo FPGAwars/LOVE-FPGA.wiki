@@ -31,7 +31,7 @@ Luego repetimos el proceso almacenando un **1** en la **posición 1**, y otro en
 
 ## Instrucciones para probar el panel 
 
-* **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Four-LEDs-four-Switches/Panel-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
+* **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Memory-4x1-test/Memory-4x1-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
 * **Conectarse** al panel web disponible en esta URL: [Panel con cuatro Switches y cuatro LEDs](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Four-LEDs-four-Switches/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
