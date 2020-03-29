@@ -16,9 +16,9 @@ En este **vídeo** se **prueba la memoria**. En los **LEDs** de la placa se pued
 
 Con los **dos switches** de la izquierda establecemos la **dirección de la memoria** a la que se quiere acceder. En el **LED VIRTUAL** vemos el **contenido** de esta posición de memoria
 
-Para probar la memoria almacenamos un 1 en las posiciones 3, 1 y 0. Primero movemos los switches a la dirección 3 (11 en binario). Ponemos el swithc de dato a 1, porque queremos grabar un 1 y apretamos el botón de escritura. El 1 se guarda en la posición 3, y se muestra en le LED virtual. También vemos el cómo se enciende el superior en la placa real
+Para **probar la memoria** almacenamos un **1** en las posiciones **3**, **1** y **0**. Primero movemos los switches a la **dirección 3** (11 en binario). Ponemos el **switch de dato** a 1, porque queremos grabar un 1 y apretamos el **botón de escritura**. El 1 se guarda en la posición 3, y se muestra en el **LED virtual**. También vemos cómo se enciende el **LED** superior en la **placa real**
 
-Luego repetimos el proceso almacenando un 1 en la posición 1, y otro en la posición 0. Después almacenamos un 0 en la posición 3, luego otro 0 en la posición 0 y finalmente otro 0 en la posición 1. En esta **tabla** se resume las **operaciones de escritura** realizadas:
+Luego repetimos el proceso almacenando un **1** en la **posición 1**, y otro en la **posición 0**. Después almacenamos un **0** en la **posición 3**, luego otro **0** en la **posición 0** y finalmente otro **0** en la **posición 1**. En esta **tabla** se resumen las **operaciones de escritura** realizadas:
 
 | Operación | Dato | Dirección | Descripción |
 |-----------|------|-----------|-------------|
