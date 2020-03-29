@@ -10,7 +10,7 @@
 
 ## Vídeo demo:  
 
-[![Click to see the youtube video](http://img.youtube.com/vi/izot6Ve7JRo/0.jpg)](https://www.youtube.com/watch?v=izot6Ve7JRo)
+[![Click to see the youtube video](http://img.youtube.com/vi/WDQf9fAv65Y/0.jpg)](https://www.youtube.com/watch?v=WDQf9fAv65Y)
 
 ## Instrucciones para probar el panel 
 
