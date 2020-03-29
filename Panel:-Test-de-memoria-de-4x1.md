@@ -12,6 +12,25 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/WDQf9fAv65Y/0.jpg)](https://www.youtube.com/watch?v=WDQf9fAv65Y)
 
+En este **vídeo** se **prueba la memoria**. En los **LEDs** de la placa se puede ver lo que contiene cada una de las posiciones, para comprobar de un vistazo todo lo que hay en la memoria. **Inicialmente** la **memoria está vacía**: todas sus posiciones contienen el valor 0
+
+Con los **dos switches** de la izquierda establecemos la **dirección de la memoria** a la que se quiere acceder. En el **LED VIRTUAL** vemos el **contenido** de esta posición de memoria
+
+Para probar la memoria almacenamos un 1 en las posiciones 3, 1 y 0. Primero movemos los switches a la dirección 3 (11 en binario). Ponemos el swithc de dato a 1, porque queremos grabar un 1 y apretamos el botón de escritura. El 1 se guarda en la posición 3, y se muestra en le LED virtual. También vemos el cómo se enciende el superior en la placa real
+
+Luego repetimos el proceso almacenando un 1 en la posición 1, y otro en la posición 0. Después almacenamos un 0 en la posición 3, luego otro 0 en la posición 0 y finalmente otro 0 en la posición 1. En esta tabla se resume las **operaciones de escritura** realizadas:
+
+| Dirección (decimal) | Dirección (binario) | Dato a escribir | Descripción |
+|---------------------|---------------------|-----------------|--------------|
+|    3                |   11                | 1               | 1 -> [3]     |
+|    1                |   01                | 1               | 1 -> [1]     |
+|    0                |   00                | 1               | 1 -> [0]     |
+|    3                |   11                | 0               | 0 -> [3]     |
+|    0                |   00                | 0               | 0 -> [0]     |
+|    1                |   01                | 0               | 0 -> [1]     |
+
+
+
 ## Instrucciones para probar el panel 
 
 * **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Four-LEDs-four-Switches/Panel-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
