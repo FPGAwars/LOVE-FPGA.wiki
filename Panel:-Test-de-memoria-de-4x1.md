@@ -41,8 +41,11 @@ Luego repetimos el proceso almacenando un **1** en la **posición 1**, y otro en
 
 Este es el **esquema** del **circuito de pruebas** del panel
 
-![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Four-LEDs-four-Switches/wiki/panel-02.png)
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Memory-4x1-test/wiki/panel-02.png)
 
-Los **cuatro switches** llegan a la FPGA por las variables **a**, **b**, **c** y **d**. Se muestra en los LEDs 7, 5, 3 y 1 respectivamente, y además se envían al PC para mostrarse en los LEDs. Las **variables de salida** se han denominado también a, b, c y d (pero podrían tener otros nombres)
+Los **switches de dirección** están asociados a las **variables booleanas** **a** y **b**. Se llevan a las entradas de dirección de la memoria. El bit de dato es la variable **c** y se introduce por la entrada de datos de la memoria (que es de un bit). La **señal de escritura** se recibe por la variable **d** y se lleva a la entrada **write** de la memoria. La salida de la memoria está asociada a la variable de salida **a**, que es la que se muestra por el **LED virtual**
 
+Este es el **esquema lógico** de lo que está ocurriendo. Los **componentes virtuales** se usan para acceder a las **entradas** de la memoria, y su **salida** se lleva al **LED virtual**
+
+(Dibujo)
 
