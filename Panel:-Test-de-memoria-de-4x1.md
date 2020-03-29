@@ -47,5 +47,6 @@ Los **switches de dirección** están asociados a las **variables booleanas** **
 
 Este es el **esquema lógico** de lo que está ocurriendo. Los **componentes virtuales** se usan para acceder a las **entradas** de la memoria, y su **salida** se lleva al **LED virtual**
 
-(Dibujo)
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Memory-4x1-test/wiki/panel-03.png)
+
 
