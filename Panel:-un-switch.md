@@ -1,8 +1,7 @@
-## Panel con un SWITCH
 
 ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-Switch/wiki/panel-03.png)
 
-### Información
+## Información
 
 * Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/One-Switch)
 * **Componente web**: [SWITCH](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch)
@@ -11,7 +10,7 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/m8TyQK9xxpk/0.jpg)](https://www.youtube.com/watch?v=m8TyQK9xxpk)
 
-### Instrucciones para probar el panel 
+## Instrucciones para probar el panel 
 
 * **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-Switch/panel-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
 * **Conectarse** al panel web disponible en esta URL: [Panel con un SWITCH](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html)
@@ -19,7 +18,7 @@
 * **Seleccionar** el puerto serie
 * **Accionar el switch** con el ratón. Cuando está en posición on (hacia arriba) se encenderá el LED 7 de la placa Alhambra II. Cuando esté en posición OFF (abajo) se apagará
 
-### Circuito de pruebas del panel
+## Circuito de pruebas del panel
 
 Este es el **esquema** del **circuito de pruebas** del panel
 
