@@ -1,6 +1,6 @@
 ## Panel con un SWITCH
 
-![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-Switch/wiki/panel-01.png)
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-Switch/wiki/panel-03.png)
 
 ### Información
 
