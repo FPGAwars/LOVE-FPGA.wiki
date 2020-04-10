@@ -8,7 +8,11 @@
 * **Descripción**: Panel con un SWITCH virtual conectado a las variables bit **a**
 * **Vídeo demo**:  
 
-[![Click to see the youtube video](http://img.youtube.com/vi/m8TyQK9xxpk/0.jpg)](https://www.youtube.com/watch?v=m8TyQK9xxpk)
+## VIDEO
+
+[![Click to see the youtube video](http://img.youtube.com/vi/S3cI9lfasgU/0.jpg)](https://www.youtube.com/watch?v=S3cI9lfasgU)
+
+[Vídeo de la versión anterior del panel](https://www.youtube.com/watch?v=m8TyQK9xxpk)
 
 ## Instrucciones para probar el panel 
 
