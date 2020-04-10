@@ -6,7 +6,6 @@
 * Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/One-Switch)
 * **Componente web**: [SWITCH](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch)
 * **Descripción**: Panel con un SWITCH virtual conectado a las variables bit **a**
-* **Vídeo demo**:  
 
 ## VIDEO
 
@@ -20,7 +19,7 @@
 * **Conectarse** al panel web disponible en esta URL: [Panel con un SWITCH](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
-* **Accionar el switch** con el ratón. Cuando está en posición on (hacia arriba) se encenderá el LED 7 de la placa Alhambra II. Cuando esté en posición OFF (abajo) se apagará
+* **Accionar el switch** con el ratón. Cuando está en posición on (hacia arriba) se encenderá el LED 7 de la placa Alhambra II. Cuando esté en posición OFF (abajo) se apagará. También se puede cambiar su estado apretando la **tecla a**
 
 ## Circuito de pruebas del panel
 
