@@ -31,4 +31,21 @@ El **estado del switch** se recibe por el **componente virtual Switch-first**, y
 
 El bloque Switch-first se conecta directamente al pin RX del **puerto serie**. Tiene una salida de **bus** de 11 bits: Es para encadenar otros componentes virtuales
 
+# Autores
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+* [Carlos Venegas Arrabé](https://github.com/cavearr) (Cavearr)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/raw/master/wiki/Portada/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Enlaces
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
+
+
 
