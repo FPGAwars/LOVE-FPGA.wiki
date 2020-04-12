@@ -1,3 +1,4 @@
+[ACCESO AL PANEL](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html)
 
 ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-Switch/wiki/panel-03.png)
 
