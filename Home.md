@@ -3,7 +3,7 @@
 # Descripción
 
 Conexión de **componentes virtuales** con **circuitos reales** en la FPGA  
-Accede a estos **paneles web** para controlar tu hardware
+Accede a los **paneles web** para controlar tu hardware
 
 # Índice de paneles web
 
