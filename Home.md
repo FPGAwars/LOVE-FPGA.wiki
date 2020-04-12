@@ -14,6 +14,11 @@ Accede a estos **paneles web** para controlar tu hardware
 | [Un switch](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches/panel.html) | [WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-un-switch)          | Panel "hola mundo" con un único **switch** asociado a la **variable booleana a** |
 | [Dos switches](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Dos-switches) | [WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Dos-switches)          |Dos switches asociados a las variables booleanas **a** y **b** |
 
+# Índice de componentes virtuales Web
+
+| Nombre | Prueba | Descripción |
+|--------|--------|-------------|
+| [Switch](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch) | [Test](https://fpgawars.github.io/LOVE-FPGA/Web-components/Switch/switch.html) | Conmutador de dos posiciones |
 
 # Enlaces
 
