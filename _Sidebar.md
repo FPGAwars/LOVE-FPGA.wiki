@@ -2,4 +2,4 @@
 
 ### Paneles web
 
-* [Un Switch](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-un-switch)
+1. [Un Switch](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-un-switch)
