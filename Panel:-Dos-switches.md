@@ -1,5 +1,5 @@
 
-![](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/Two-LEDs)
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches/wiki/panel-01.png)
 
 ## Información
 
