@@ -16,9 +16,9 @@ Accede a estos **paneles web** para controlar tu hardware
 
 # Índice de componentes virtuales Web
 
-| Nombre | Prueba | Descripción |
-|--------|--------|-------------|
-| [Switch](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch) | [Test](https://fpgawars.github.io/LOVE-FPGA/Web-components/Switch/switch.html) | Conmutador de dos posiciones |
+|Icono | Nombre | Prueba | Descripción |
+|-------|--------|--------|-------------|
+| ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-components/Switch/img/switch_on.png)      | [Switch](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch) | [Test](https://fpgawars.github.io/LOVE-FPGA/Web-components/Switch/switch.html) | Conmutador de dos posiciones |
 
 # Enlaces
 
