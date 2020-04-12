@@ -1,3 +1,5 @@
+![](https://github.com/FPGAwars/LOVE-FPGA/blob/master/wiki/project-logo.png)
+
 # LOVE-FPGA
 
 Conexión de **componentes virtuales** con **circuitos reales** en la FPGA  
