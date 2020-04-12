@@ -9,9 +9,7 @@
 
 ## VIDEO
 
-[![Click to see the youtube video](http://img.youtube.com/vi/S3cI9lfasgU/0.jpg)](https://www.youtube.com/watch?v=S3cI9lfasgU)
-
-[Vídeo de la versión anterior del panel](https://www.youtube.com/watch?v=m8TyQK9xxpk)
+[![Click to see the youtube video](http://img.youtube.com/vi/n8WTWNlL8CA/0.jpg)](https://www.youtube.com/watch?v=n8WTWNlL8CA)
 
 ## Instrucciones para probar el panel 
 
