@@ -1,8 +1,9 @@
 ![](https://github.com/FPGAwars/LOVE-FPGA/blob/master/wiki/project-logo.png)
 
-# LOVE-FPGA
+## Descripción
 
 Conexión de **componentes virtuales** con **circuitos reales** en la FPGA  
+Accede a estos **paneles web** para controlar tu hardware
 
 ## Índice de paneles web
 
@@ -12,3 +13,12 @@ Conexión de **componentes virtuales** con **circuitos reales** en la FPGA
 |-----------|---------------|-------------|
 | Un switch | WIKI          | Panel "hola mundo" con un único **switch** asociado a la **variable booleana a** |
 
+# Autor
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/raw/master/wiki/CT6-spi-maestro/logos-urjc-gsyc-peloto.png)
+
+# Licencia
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
