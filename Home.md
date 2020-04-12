@@ -1,17 +1,23 @@
 ![](https://github.com/FPGAwars/LOVE-FPGA/blob/master/wiki/project-logo.png)
 
-## Descripción
+# Descripción
 
 Conexión de **componentes virtuales** con **circuitos reales** en la FPGA  
 Accede a estos **paneles web** para controlar tu hardware
 
-## Índice de paneles web
+# Índice de paneles web
 
 **Paneles web** de ejemplo con **componentes virtuales** para usar con nuestros circuitos
 
 | Panel     | Documentación | Descripción |
 |-----------|---------------|-------------|
-| [Un switch](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-un-switch) | WIKI          | Panel "hola mundo" con un único **switch** asociado a la **variable booleana a** |
+| [Un switch](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-un-switch) | [WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-un-switch)          | Panel "hola mundo" con un único **switch** asociado a la **variable booleana a** |
+
+
+# Enlaces
+
+* [Colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection). Colección de bloques y ejemplos para la conexión con los componentes virtuales
+
 
 # Autor
 
