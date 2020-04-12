@@ -23,7 +23,7 @@
 
 Este es el **esquema** del **circuito de pruebas** del panel
 
-![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-Switch/wiki/panel-02-2.png)
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches/wiki/panel-02.png)
 
 El **estado del switch** se recibe por el **componente virtual Switch-first**, y se saca directamente por el LED7 para verlo. Este componente está disponible en la [Colección LOVE-FPGA](https://github.com/FPGAwars/LOVE-FPGA-Collection)
 
