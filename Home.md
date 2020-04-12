@@ -11,7 +11,7 @@ Accede a estos **paneles web** para controlar tu hardware
 
 | Panel     | Documentación | Descripción |
 |-----------|---------------|-------------|
-| Un switch | WIKI          | Panel "hola mundo" con un único **switch** asociado a la **variable booleana a** |
+| [Un switch](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-un-switch) | WIKI          | Panel "hola mundo" con un único **switch** asociado a la **variable booleana a** |
 
 # Autor
 
