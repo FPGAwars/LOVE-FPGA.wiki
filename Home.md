@@ -4,7 +4,7 @@
 
 Conexión de **componentes virtuales** con **circuitos reales** en la FPGA  
 
-## ïndice de paneles web
+## Índice de paneles web
 
 **Paneles web** de ejemplo con **componentes virtuales** para usar con nuestros circuitos
 
