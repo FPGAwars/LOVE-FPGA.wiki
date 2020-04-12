@@ -13,7 +13,7 @@
 
 ## Instrucciones para probar el panel 
 
-* **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-Switch/panel-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
+* **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches/panel-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
 * **Conectarse** al panel web disponible en esta URL: [Panel con un SWITCH](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
