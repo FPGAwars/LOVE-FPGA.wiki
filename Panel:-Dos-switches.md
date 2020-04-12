@@ -14,10 +14,10 @@
 ## Instrucciones para probar el panel 
 
 * **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches/panel-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
-* **Conectarse** al panel web disponible en esta URL: [Panel con un SWITCH](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html)
+* **Conectarse** al panel web disponible en esta URL: [Panel con dos SWITCHES](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
-* **Accionar el switch** con el ratón. Cuando está en posición on (hacia arriba) se encenderá el LED 7 de la placa Alhambra II. Cuando esté en posición OFF (abajo) se apagará. También se puede cambiar su estado apretando la **tecla a**
+* **Accionar los swithces** con el ratón. También se puede cambiar sus estado apretando las teclas **a** y **b**
 
 ## Circuito de pruebas del panel
 
