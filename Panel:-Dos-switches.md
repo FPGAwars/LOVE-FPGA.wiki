@@ -3,9 +3,9 @@
 
 ## Información
 
-* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/One-Switch)
+* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/Two-Switches)
 * **Componente web**: [SWITCH](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch)
-* **Descripción**: Panel con un SWITCH virtual conectado a las variables bit **a**
+* **Descripción**: Panel con dos SWITCHES virtuales conectados a las variables booleanas **a** y **b**
 
 ## VIDEO
 
