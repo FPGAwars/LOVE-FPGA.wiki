@@ -9,7 +9,7 @@ Accede a estos **paneles web** para controlar tu hardware
 
 **Paneles web** de ejemplo con **componentes virtuales** para usar con nuestros circuitos
 
-| Panel     | Documentación | Descripción |
+| Panel     | Info | Descripción |
 |-----------|---------------|-------------|
 | [Un switch](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches/panel.html) | [WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-un-switch)          | Panel "hola mundo" con un único **switch** asociado a la **variable booleana a** |
 | [Dos switches](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Dos-switches) | [WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Dos-switches)          |Dos switches asociados a las variables booleanas **a** y **b** |
