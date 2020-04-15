@@ -28,11 +28,11 @@ Este es el **esquema** del **circuito de pruebas** del panel
 
 ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches-One-Pushbutton/wiki/panel-02.png)
 
-Tiene **dos bloques** con **switches virtuales**, pero son diferentes. El primero es el bloque **Switch-First**. Se conecta por la izquierda directametne al **puerto serie**, por donde llegan los** comandos** de la interfaz gráfica. Por su derecha saca una señal de bus, a la que se conecta el segundo bloque **Switch**. Este segundo bloque hace las mismas funciones que el primero, pero se conecta al **bus** en vez de al puerto serie. Salvo este detalle de conexión, su funcionamiento interno es el mismo
+Tiene **dos bloques** con **switches virtuales** y uno con un **pulsador virtual**. Están todos conectados al bus que genera el primer componente. Este primer componente (switch-first) se conecta al pin serie y produce de salida el BUS VIB (Virtual Input Bus) al que se conectan el resto de componentes virtuales de entrada
 
-Cuando se activa el **switch a** en la **interfaz**, se envía un **comando** para este switch, que lo captura este primer bloque. Cuando se activa el **switch b** en la interfaz, se envía otro mensaje. Pero esta vez el switch **a** NO lo captura, porque no es para él. Lo **captura** el bloque del switch b, conectado al bus.
+Cuando se aprieta el **pulsador c** se envía un comando que llega hasta el bloque pushbutton, y modifica su bit en consecuencia. El resto de componentes ignoran el este comando, ya que su variable es diferente a la que trae va por el comando
 
-Este mecanismo nos permite **encadenar** la cantidad de switches que queramos. En este ejemplo sólo hay dos, pero podríamos colocar muchos más.
+Este mecanismo nos permite **encadenar** la cantidad de switches y pulsadores que queramos, en cualquier orden
 
 # Autores
 
