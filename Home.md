@@ -21,6 +21,7 @@ Accede a los **paneles web** para controlar tu hardware
 |Icono | Nombre | Prueba | Descripción |
 |-------|--------|--------|-------------|
 | ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-components/Switch/img/switch_on.png)      | [Switch](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch) | [Test](https://fpgawars.github.io/LOVE-FPGA/Web-components/Switch/switch.html) | Conmutador de dos posiciones |
+| ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-components/Switch/img/switch_on.png)      | [PushButton](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/PushButton) | [Test](https://fpgawars.github.io/LOVE-FPGA/Web-components/Switch/switch.html) | Pulsador |
 
 # Enlaces
 
