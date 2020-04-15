@@ -4,9 +4,11 @@
 
 ## Información
 
-* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/Two-Switches)
-* **Componente web**: [SWITCH](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch)
-* **Descripción**: Panel con dos SWITCHES virtuales conectados a las variables booleanas **a** y **b**
+* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/Two-Switches-One-Pushbutton)
+* **Componentes web**: 
+  * [SWITCH](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch)
+  * [PULSADOR](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/PushButton)
+* **Descripción**: Panel con dos SWITCHES virtuales conectados a las variables booleanas **a** y **b**, y un PULSADOR virtual conectado a la variable booleana **c**
 
 ## VIDEO
 
