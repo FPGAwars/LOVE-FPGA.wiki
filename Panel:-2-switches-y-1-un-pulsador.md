@@ -26,7 +26,7 @@
 
 Este es el **esquema** del **circuito de pruebas** del panel
 
-![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches/wiki/panel-02.png)
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches-One-Pushbutton/wiki/panel-02.png)
 
 Tiene **dos bloques** con **switches virtuales**, pero son diferentes. El primero es el bloque **Switch-First**. Se conecta por la izquierda directametne al **puerto serie**, por donde llegan los** comandos** de la interfaz gráfica. Por su derecha saca una señal de bus, a la que se conecta el segundo bloque **Switch**. Este segundo bloque hace las mismas funciones que el primero, pero se conecta al **bus** en vez de al puerto serie. Salvo este detalle de conexión, su funcionamiento interno es el mismo
 
