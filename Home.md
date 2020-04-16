@@ -12,7 +12,7 @@ Accede a los **paneles web** para controlar tu hardware
 |   | Panel     | Info | Descripción |
 |---|-----------|---------------|-------------|
 | ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Web-panels/panel-thumb-01.png) | [Un switch](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-Switch/panel.html) | [WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-un-switch)          | Panel "hola mundo" con un único **switch** asociado a la **variable booleana a** |
-|  | [Dos switches](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches/panel.html) | [WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Dos-switches)          |**Dos switches** asociados a las variables booleanas **a** y **b** |
+| ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Web-panels/panel-thumb-02.png) | [Dos switches](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches/panel.html) | [WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Dos-switches)          |**Dos switches** asociados a las variables booleanas **a** y **b** |
 | | [Dos switches y un Pulsador](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches-One-Pushbutton/panel.html) | [WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-2-switches-y-1-un-pulsador)          | |**Dos switches** asociados a las variables booleanas **a** y **b** y un pulsador a la variable booleana **c** |
 
 
