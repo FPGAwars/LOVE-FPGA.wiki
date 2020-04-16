@@ -12,11 +12,11 @@
 
 ## Instrucciones para probar el panel 
 
-* **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches-One-Pushbutton/panel-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
-* **Conectarse** al panel web disponible en esta URL: [Panel con dos SWITCHES y un PULSADOR](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches-One-Pushbutton/panel.html)
+* **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches-Two-PushButtons/panel-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
+* **Conectarse** al panel web disponible en esta URL: [Panel con dos SWITCHES y dos PULSADORES](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches-Two-PushButtons/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
-* **Accionar los swithces**y el **pulsador** con el ratón. También se puede cambiar sus estado apretando las teclas **a**, **b** y **c**
+* **Accionar los swithces**y el **pulsador** con el ratón. También se puede cambiar sus estado apretando las teclas **a**, **b**, **c** y **d**
 
 ## Circuito de pruebas del panel
 
