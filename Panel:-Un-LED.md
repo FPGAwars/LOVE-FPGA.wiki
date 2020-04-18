@@ -16,10 +16,13 @@
 ## Instrucciones para probar el panel 
 
 * **Cargar** uno de estos circuitos de pruebas en la FPGA, usando [Icestudio](https://icestudio.io/): [Circuito 1](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-LED/panel-test.ice) / Circuito 2
-* **Conectarse** al panel web disponible en esta URL: [Panel con dos SWITCHES y dos PULSADORES](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches-Two-PushButtons/panel.html)
+* **Conectarse** al panel web disponible en esta URL: [Panel con un LED](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-LED/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
-* **Accionar los swithces**y el **pulsador** con el ratón. También se puede cambiar sus estado apretando las teclas **a**, **b**, **c** y **d**
+* Según el circuito de pruebas cargado:
+  * Circuito 1: Al apretar el pulsador sw1 se encenderá tanto un LED real como el LED virtual
+  * Circuito 2: El LED virtual y el real pardearán a una frecuencia de 2 Hz
+* El led Virtual está asociado a la variable booleana **a**
 
 ## Circuito de pruebas del panel
 
