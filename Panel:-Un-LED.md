@@ -9,6 +9,10 @@
   * [LED](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Led)
 * **Descripción**: Panel un LED asociado a la variable booleana **a**
 
+## VIDEOS
+
+[![Click to see the youtube video](http://img.youtube.com/vi/uycGad61imk/0.jpg)](https://www.youtube.com/watch?v=uycGad61imk)
+
 ## Instrucciones para probar el panel 
 
 * **Cargar** [este circuito de pruebas](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches-Two-PushButtons/panel-test.ice) en la FPGA, usando [Icestudio](https://icestudio.io/)
