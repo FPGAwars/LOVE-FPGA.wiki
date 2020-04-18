@@ -22,7 +22,7 @@
 
 ## Instrucciones para probar el panel 
 
-* **Cargar** uno de estos circuitos de pruebas en la FPGA, usando **Icestudio**: [Circuito 1](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-LED/panel-test.ice) / Circuito 2
+* **Cargar** uno de estos circuitos de pruebas en la FPGA, usando **Icestudio**: [Circuito 1](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-LED/panel-test.ice) / [Circuito 2](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-LED/panel-test2.ice)
 * **Conectarse** al panel web disponible en esta URL: [Panel con un LED](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-LED/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
