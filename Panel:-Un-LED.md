@@ -24,7 +24,11 @@
   * Circuito 2: El LED virtual y el real pardearán a una frecuencia de 2 Hz
 * El led Virtual está asociado a la variable booleana **a**
 
-## Circuito de pruebas del panel
+## Circuitos de pruebas del panel
+
+Se han creado dos circuitos para probar este panel
+
+### Circuito 1: Encender LED virtual con el pulsador real
 
 Este es el **esquema** del **circuito de pruebas** del panel
 
