@@ -51,7 +51,9 @@ Como en este ejemplo **sólo hay un LED**, el bus se conecta al propio component
 
 Este es el **esquema** del **circuito de pruebas 2** del panel
 
-TODO
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-LED/wiki/panel-03.png)
+
+Es igual que el circuito 1, pero ahora el bit que activa los dos LEDs, el real y el virtual proviene de un corazón de 1Hz, en vez del pulsador externo
 
 # Autores
 
