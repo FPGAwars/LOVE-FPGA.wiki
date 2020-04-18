@@ -20,8 +20,8 @@
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
 * Según el circuito de pruebas cargado:
-  * Circuito 1: Al apretar el pulsador sw1 se encenderá tanto un LED real como el LED virtual
-  * Circuito 2: El LED virtual y el real pardearán a una frecuencia de 2 Hz
+  * **Circuito 1**: Al apretar el pulsador sw1 se encenderá tanto un LED real como el LED virtual
+  * **Circuito 2**: El LED virtual y el real pardearán a una frecuencia de 2 Hz
 * El led Virtual está asociado a la variable booleana **a**
 
 ## Circuitos de prueba del panel
