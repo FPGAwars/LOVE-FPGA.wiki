@@ -11,7 +11,14 @@
 
 ## VIDEOS
 
+### Encendiendo el LED virtual con un pulsador
+
 [![Click to see the youtube video](http://img.youtube.com/vi/ycp8d5fJK6Q/0.jpg)](https://www.youtube.com/watch?v=ycp8d5fJK6Q)
+
+### Parpadeo del LED virtual a 1Hz
+
+[![Click to see the youtube video](http://img.youtube.com/vi/Mi0ew0z-PlU/0.jpg)](https://www.youtube.com/watch?v=Mi0ew0z-PlU)
+
 
 ## Instrucciones para probar el panel 
 
