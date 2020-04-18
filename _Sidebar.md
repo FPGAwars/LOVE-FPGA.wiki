@@ -2,13 +2,13 @@
 
 ### Paneles web
 
-#### Sólo entradas
+##### Sólo entradas
 
 1. [Un Switch](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-un-switch)  
 2. [Dos Switches](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Dos-switches)  
 3. [Dos Switches y un Pulsador](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-2-switches-y-1-un-pulsador)  
 4. [Dos Switches y dos Pulsadores](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-2-switches-y-2-pulsadores) 
 
-#### Sólo salidas
+##### Sólo salidas
  
 5. [Un LED](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Un-LED)
