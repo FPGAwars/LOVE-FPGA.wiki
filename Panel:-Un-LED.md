@@ -1,14 +1,13 @@
-[ACCESO AL PANEL](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches-Two-PushButtons/panel.html)
+[ACCESO AL PANEL](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-LED/panel.html)
 
-![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches-Two-PushButtons/wiki/panel-01.png)
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-LED/wiki/panel-01.png)
 
 ## Información
 
-* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/Two-Switches-Two-PushButtons)
+* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/One-LED)
 * **Componentes web**: 
-  * [SWITCH](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch)
-  * [PULSADOR](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/PushButton)
-* **Descripción**: Panel con dos SWITCHES virtuales conectados a las variables booleanas **a** y **b**, y dos PULSADORES virtuales conectados a las variables booleanas **c** y **d**
+  * [LED](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Led)
+* **Descripción**: Panel un LED asociado a la variable booleana **a**
 
 ## Instrucciones para probar el panel 
 
