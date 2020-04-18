@@ -28,7 +28,7 @@
 * **Seleccionar** el puerto serie
 * Según el circuito de pruebas cargado:
   * **Circuito 1**: Al apretar el pulsador sw1 se encenderá tanto un LED real como el LED virtual
-  * **Circuito 2**: El LED virtual y el real pardearán a una frecuencia de 2 Hz
+  * **Circuito 2**: El LED virtual y el real pardearán a una frecuencia de 1 Hz
 * El led Virtual está asociado a la variable booleana **a**
 
 ## Circuitos de prueba del panel
@@ -46,6 +46,12 @@ La señal que llega del **pulsador físico** se lleva a un **LED real** y al com
 Este bloque está pensado para que se puedan conectar todos los leds que se quieran, **encadenando** unos otros a través del **bus VOB** (Virtual Output Bus). El **último bloque** debe ser el LED-tx, y su salida de bus VOB debe estar conectada con la entrada del bus VOB del PRIMER componente de la cadena
 
 Como en este ejemplo **sólo hay un LED**, el bus se conecta al propio componente
+
+### Circuito 2: Parpadeo de un LED virtual a 1 Hz
+
+Este es el **esquema** del **circuito de pruebas 2** del panel
+
+TODO
 
 # Autores
 
