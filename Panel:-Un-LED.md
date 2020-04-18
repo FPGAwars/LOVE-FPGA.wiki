@@ -30,11 +30,15 @@ Se han creado dos circuitos para probar este panel
 
 ### Circuito 1: Encender LED virtual con el pulsador real
 
-Este es el **esquema** del **circuito de pruebas** del panel
+Este es el **esquema** del **circuito de pruebas 1** del panel
 
-![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-Switches-Two-PushButtons/wiki/panel-02.png)
+![](https://github.com/FPGAwars/LOVE-FPGA/blob/master/Web-panels/One-LED/wiki/panel-02.png)
 
-Tiene **dos bloques** con **switches virtuales** y dos con **pulsadores virtuales**. Están todos conectados al bus que genera el primer componente. Este primer componente (switch-first) se conecta al pin serie y produce de salida el BUS VIB (Virtual Input Bus) al que se conectan el resto de componentes virtuales de entrada
+La señal que llega del **pulsador físico** se lleva a un **LED real** y al componente **LED-tx**, que transmite el estado al **LED virtual** a través del **puerto serie**. Este led Virtual está asociado a la variable booleana **a**
+
+Este bloque está pensado para que se puedan conectar todos los leds que se quieran, **encadenando** unos otros a través del **bus VOB** (Virtual Output Bus). El **último bloque** debe ser el LED-tx, y su salida de bus VOB debe estar conectada con la entrada del bus VOB del PRIMER componente de la cadena
+
+Como en este ejemplo sólo hay un LED, el bus se conecta al propio componente
 
 # Autores
 
