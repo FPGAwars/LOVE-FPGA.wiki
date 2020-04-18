@@ -15,7 +15,7 @@ Accede a los **paneles web** para controlar tu hardware
 | [![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Web-panels/panel-thumb-02.png)](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches/panel.html) | [[WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Dos-switches)] **Dos switches** asociados a las variables booleanas **a** y **b** |
 | [![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Web-panels/panel-thumb-03.png)](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches-One-Pushbutton/panel.html) | [[WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-2-switches-y-1-un-pulsador)] **Dos switches** asociados a las variables booleanas **a** y **b**, y un pulsador a la variable booleana **c** |
 | [![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Web-panels/panel-thumb-04.png)](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-Switches-Two-PushButtons/panel.html) | [[WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-2-switches-y-2-pulsadores)] **Dos switches** asociados a las variables booleanas **a** y **b**, y dos pulsadores a las variables booleanas **c** y **d** |
-| [![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Web-panels/panel-thumb-05.png)](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-LED/panel.html) | [[WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-2-switches-y-2-pulsadores)] **Un LED** asociados a las variable booleana **a** |
+| [![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/wiki/Web-panels/panel-thumb-05.png)](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-LED/panel.html) | [[WIKI](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Un-LED)] **Un LED** asociados a las variable booleana **a** |
 
 
 
