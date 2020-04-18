@@ -38,7 +38,7 @@ La señal que llega del **pulsador físico** se lleva a un **LED real** y al com
 
 Este bloque está pensado para que se puedan conectar todos los leds que se quieran, **encadenando** unos otros a través del **bus VOB** (Virtual Output Bus). El **último bloque** debe ser el LED-tx, y su salida de bus VOB debe estar conectada con la entrada del bus VOB del PRIMER componente de la cadena
 
-Como en este ejemplo sólo hay un LED, el bus se conecta al propio componente
+Como en este ejemplo **sólo hay un LED**, el bus se conecta al propio componente
 
 # Autores
 
