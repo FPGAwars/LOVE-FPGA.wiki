@@ -15,10 +15,6 @@
 
 [![Click to see the youtube video](http://img.youtube.com/vi/onP4iw8JE2E)](https://www.youtube.com/watch?v=onP4iw8JE2E)
 
-### Parpadeo del LED virtual a 1Hz
-
-[![Click to see the youtube video](http://img.youtube.com/vi/Mi0ew0z-PlU/0.jpg)](https://www.youtube.com/watch?v=Mi0ew0z-PlU)
-
 
 ## Instrucciones para probar el panel 
 
