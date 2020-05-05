@@ -4,35 +4,29 @@
 
 ## Información
 
-* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/One-LED)
+* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/Two-LEDs)
 * **Componentes web**: 
   * [LED](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Led)
-* **Descripción**: Panel un LED asociado a la variable booleana **a**
+* **Descripción**: Panel con dos LEDs asociados a las variables booleanas **a** y **b**
 
 ## VIDEOS
 
-### Encendiendo el LED virtual con un pulsador
+### Contador de 2 bits en los LEDs virtuales
 
 [![Click to see the youtube video](http://img.youtube.com/vi/onP4iw8JE2E/0.jpg)](https://www.youtube.com/watch?v=onP4iw8JE2E)
 
 ## Instrucciones para probar el panel 
 
-* **Cargar** uno de estos circuitos de pruebas en la FPGA, usando **Icestudio**: [Circuito 1](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-LED/panel-test.ice) / [Circuito 2](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-LED/panel-test2.ice)
-* **Conectarse** al panel web disponible en esta URL: [Panel con un LED](https://fpgawars.github.io/LOVE-FPGA/Web-panels/One-LED/panel.html)
+* **Cargar** este circuito de pruebas en la FPGA, usando **Icestudio**: [Circuito](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-LEDs/Panel-test.ice) 
+* **Conectarse** al panel web disponible en esta URL: [Panel con dos LEDs](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-LEDs/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
-* Según el circuito de pruebas cargado:
-  * **Circuito 1**: Al apretar el pulsador sw1 se encenderá tanto un LED real como el LED virtual
-  * **Circuito 2**: El LED virtual y el real pardearán a una frecuencia de 1 Hz
-* El led Virtual está asociado a la variable booleana **a**
+* Se verá en los LEDs virtuales un contador de 2 bits, que se actualiza cada segundo
+* Los LEDs virtuales están asociados a la variables booleanas **a** y **b**
 
-## Circuitos de prueba del panel
+## Circuito de prueba del panel
 
-Se han creado dos circuitos para probar este panel
-
-### Circuito 1: Encender LED virtual con el pulsador real
-
-Este es el **esquema** del **circuito de pruebas 1** del panel
+Este es el **esquema** del **circuito de pruebas** del panel
 
 ![](https://github.com/FPGAwars/LOVE-FPGA/blob/master/Web-panels/One-LED/wiki/panel-02.png)
 
