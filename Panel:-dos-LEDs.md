@@ -28,21 +28,10 @@
 
 Este es el **esquema** del **circuito de pruebas** del panel
 
-![](https://github.com/FPGAwars/LOVE-FPGA/blob/master/Web-panels/One-LED/wiki/panel-02.png)
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-LEDs/wiki/panel-04.png)
 
-La señal que llega del **pulsador físico** se lleva a un **LED real** y al componente **LED-tx**, que transmite el estado al **LED virtual** a través del **puerto serie**. Este led Virtual está asociado a la variable booleana **a**
+El **contador de 2 bits** se incrementa cada segundo. Mediante el pulsador físico SW1 se pone a cero. Los dos bits del contador se muestran en dos **LEDs físicos** y se envían a los **dos leds virtuales**. Se pueden conectar tantos LEDs virtuales como se quiera. Se unen formando una **cadena** en la que el primer elemento debe ser el **bloque LED-tx**, que es el que realiza la transmisión serie al PC. El resto de LEDs se implementan con el **bloque LED**
 
-Este bloque está pensado para que se puedan conectar todos los leds que se quieran, **encadenando** unos otros a través del **bus VOB** (Virtual Output Bus). El **último bloque** debe ser el LED-tx, y su salida de bus VOB debe estar conectada con la entrada del bus VOB del PRIMER componente de la cadena
-
-Como en este ejemplo **sólo hay un LED**, el bus se conecta al propio componente
-
-### Circuito 2: Parpadeo de un LED virtual a 1 Hz
-
-Este es el **esquema** del **circuito de pruebas 2** del panel
-
-![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/One-LED/wiki/panel-03.png)
-
-Es igual que el circuito 1, pero ahora el bit que activa los dos LEDs, el real y el virtual proviene de un corazón de 1Hz, en vez del pulsador externo
 
 # Autores
 
