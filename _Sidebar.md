@@ -11,4 +11,5 @@
 
 ##### Sólo salidas
  
-5. [Un LED](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Un-LED)
+5. [Un LED](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Un-LED)  
+6. [Dos LEDs](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-dos-LEDs)  
