@@ -13,8 +13,7 @@
 
 ### Encendiendo el LED virtual con un pulsador
 
-[![Click to see the youtube video](http://img.youtube.com/vi/onP4iw8JE2E)](https://www.youtube.com/watch?v=onP4iw8JE2E)
-
+[![Click to see the youtube video](http://img.youtube.com/vi/onP4iw8JE2E/0.jpg)](https://www.youtube.com/watch?v=onP4iw8JE2E)
 
 ## Instrucciones para probar el panel 
 
