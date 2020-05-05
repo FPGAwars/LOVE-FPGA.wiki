@@ -13,7 +13,7 @@
 
 ### Encendiendo el LED virtual con un pulsador
 
-[![Click to see the youtube video](http://img.youtube.com/vi/ycp8d5fJK6Q/0.jpg)](https://www.youtube.com/watch?v=ycp8d5fJK6Q)
+[![Click to see the youtube video](http://img.youtube.com/vi/onP4iw8JE2E)](https://www.youtube.com/watch?v=onP4iw8JE2E)
 
 ### Parpadeo del LED virtual a 1Hz
 
