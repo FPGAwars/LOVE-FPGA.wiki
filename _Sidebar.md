@@ -13,3 +13,7 @@
  
 5. [Un LED](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-Un-LED)  
 6. [Dos LEDs](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-dos-LEDs)  
+
+##### Entradas y Salidas
+
+7. [4 Switches, 4 Pulsadores y 8 LEDs](https://github.com/FPGAwars/LOVE-FPGA/wiki/Panel:-4-Switches,-4-Pulsadores-y-8-LEDs)
