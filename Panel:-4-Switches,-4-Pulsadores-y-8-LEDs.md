@@ -4,7 +4,7 @@
 
 ## Información
 
-* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/Two-LEDs)
+* Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/04-Switches-04-Buttons-08-LEDs)
 * **Componentes web**: 
   * [LED](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Led)
 * **Descripción**: Panel con dos LEDs asociados a las variables booleanas **a** y **b**
