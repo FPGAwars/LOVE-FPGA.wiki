@@ -19,12 +19,13 @@
 
 ## Instrucciones para probar el panel 
 
-* **Cargar** este circuito de pruebas en la FPGA, usando **Icestudio**: [Circuito](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-LEDs/Panel-test.ice) 
-* **Conectarse** al panel web disponible en esta URL: [Panel con dos LEDs](https://fpgawars.github.io/LOVE-FPGA/Web-panels/Two-LEDs/panel.html)
+* **Cargar** este circuito de pruebas en la FPGA, usando **Icestudio**: [Circuito](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/04-Switches-04-Buttons-08-LEDs/Panel-test.ice) 
+* **Conectarse** al panel web disponible en esta URL: [Panel con 4 interruptores, 4 pulsadores y 8 LEDs](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
-* Se verá en los LEDs virtuales un contador de 2 bits, que se actualiza cada segundo
-* Los LEDs virtuales están asociados a la variables booleanas **a** y **b**
+* Al activar los interruptores o apretar los pulsadores se encenderán tanto los LEDs reales como los virtuales
+* Los interruptores están a asociados a las **variables booleanas de entrada** **a**,**b**,**c** y **d**. Los pulsadores a **e**,**f**,**g** y **h**
+* Los LEDs virtuales están asociados a la **variables booleanas de salida** **a**, **b**, **c**, **d**, **e**, **f**, **g** y **h**
 
 ## Circuito de prueba del panel
 
