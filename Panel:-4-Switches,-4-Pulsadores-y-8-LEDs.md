@@ -15,7 +15,7 @@
 
 ### Contador de 2 bits en los LEDs virtuales
 
-[![Click to see the youtube video](http://img.youtube.com/vi/onP4iw8JE2E/0.jpg)](https://www.youtube.com/watch?v=onP4iw8JE2E)
+[![Click to see the youtube video](http://img.youtube.com/vi/gS7hlhaEK2s/0.jpg)](https://www.youtube.com/watch?v=gS7hlhaEK2s)
 
 ## Instrucciones para probar el panel 
 
