@@ -31,10 +31,13 @@
 
 Este es el **esquema** del **circuito de pruebas** del panel
 
-![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/Two-LEDs/wiki/panel-04.png)
+![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/04-Switches-04-Buttons-08-LEDs/wiki/panel-02.png)
 
-El **contador de 2 bits** se incrementa cada segundo. Mediante el pulsador físico SW1 se pone a cero. Los dos bits del contador se muestran en dos **LEDs físicos** y se envían a los **dos leds virtuales**. Se pueden conectar tantos LEDs virtuales como se quiera. Se unen formando una **cadena** en la que el primer elemento debe ser el **bloque LED-tx**, que es el que realiza la transmisión serie al PC. El resto de LEDs se implementan con el **bloque LED**
+Los **8 elementos de entrada** (4 swithces y 4 pulsadores) están en la **parte superior**. La información la recibe el **primer componente**, por el **pin RX**, y envía la información por el **BUS** al resto de bloques de entradas
 
+El estado de cada pulsador y switch se muestra en los LEDs físicos
+
+En la parte inferior se encuentran los **8 LEDs virtuales**, que están conectados directamente a los swithces y pulsadores para mostrar su estado. Todos los LEDs están conectados al **bus de salida VOB**. El bloque de la derecha es el que hace la **transmisión** por el **puerto serie** al PC
 
 # Autores
 
