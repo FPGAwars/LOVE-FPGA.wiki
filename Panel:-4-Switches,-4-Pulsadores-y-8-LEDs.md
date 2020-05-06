@@ -6,8 +6,10 @@
 
 * Acceso a [Ficheros fuentes en el repositorio](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-panels/04-Switches-04-Buttons-08-LEDs)
 * **Componentes web**: 
+  * [SWITCH](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Switch)
+  * [PULSADOR](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/PushButton)
   * [LED](https://github.com/FPGAwars/LOVE-FPGA/tree/master/Web-components/Led)
-* **Descripción**: Panel con dos LEDs asociados a las variables booleanas **a** y **b**
+* **Descripción**: Panel con **4 interruptores** (switches) asociados a las variables booleanas a,b,c y d, **4 botones** en las variables e,f,g y h,  y **8 LEDs** en las variables de salida a,b,c,d,e,f,g y h
 
 ## VIDEOS
 
