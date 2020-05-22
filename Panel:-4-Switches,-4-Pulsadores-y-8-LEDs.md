@@ -1,4 +1,4 @@
-[ACCESO AL PANEL](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html)
+[ACCESO AL PANEL](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/Web-panels/panel.html)
 
 ![](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/04-Switches-04-Buttons-08-LEDs/wiki/panel-01.png)
 
