@@ -20,7 +20,7 @@
 ## Instrucciones para probar el panel 
 
 * **Cargar** este circuito de pruebas en la FPGA, usando **Icestudio**: [Circuito](https://github.com/FPGAwars/LOVE-FPGA/raw/master/Web-panels/04-Switches-04-Buttons-08-LEDs/Panel-test.ice) 
-* **Conectarse** al panel web disponible en esta URL: [Panel con 4 interruptores, 4 pulsadores y 8 LEDs](https://fpgawars.github.io/LOVE-FPGA/Web-panels/04-Switches-04-Buttons-08-LEDs/panel.html)
+* **Conectarse** al panel web disponible en esta URL: [Panel con 4 interruptores, 4 pulsadores y 8 LEDs](https://fpgawars.github.io/LOVE-FPGA/Releases/v0.1.0/Web-panels/panel.html)
 * Apretar el botón de **Conectar**
 * **Seleccionar** el puerto serie
 * Al activar los interruptores o apretar los pulsadores se encenderán tanto los LEDs reales como los virtuales
